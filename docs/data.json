@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 11:25:16",
+  "generated_at": "2026-12-03 16:07:02",
   "trading_day": true,
   "lookback": 20,
   "threshold_pct": 0.1,
@@ -8,37 +8,31 @@
       "key": "sh",
       "name": "上证指数",
       "code": "000001",
-      "base_date": "2026-11-04",
-      "base_price": 3686.17,
-      "last_price": 3656.23,
-      "cum_pct": -0.81
+      "base_date": "2026-11-05",
+      "base_price": 3689.91,
+      "last_price": 3664.02,
+      "cum_pct": -0.7
     },
     {
       "key": "cy",
       "name": "创业板50指数",
       "code": "399673",
-      "base_date": "2026-11-04",
-      "base_price": 2558.0,
-      "last_price": 2465.74,
-      "cum_pct": -3.61
+      "base_date": "2026-11-05",
+      "base_price": 2565.98,
+      "last_price": 2452.58,
+      "cum_pct": -4.42
     },
     {
       "key": "nd",
       "name": "国泰纳指ETF",
       "code": "513100",
-      "base_date": "2026-11-04",
-      "base_price": 2.242,
-      "last_price": 2.167,
-      "cum_pct": -3.35
+      "base_date": "2026-11-05",
+      "base_price": 2.229,
+      "last_price": 2.174,
+      "cum_pct": -2.47
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-05",
-      "sh": 0.1,
-      "cy": 0.31,
-      "nd": -0.58
-    },
     {
       "date": "2026-11-06",
       "sh": -1.1,
@@ -149,14 +143,20 @@
     },
     {
       "date": "2026-12-02",
-      "sh": 0.08,
-      "cy": -0.03,
-      "nd": -0.41
+      "sh": 0.4,
+      "cy": 0.42,
+      "nd": -0.6
+    },
+    {
+      "date": "2026-12-03",
+      "sh": -0.1,
+      "cy": -0.98,
+      "nd": 0.51
     }
   ],
   "signal": "EMPTY",
   "action": "空仓",
-  "reason": "上证指数涨幅最大（-0.81%），不满足买入条件，按规则空仓。",
+  "reason": "上证指数涨幅最大（-0.70%），不满足买入条件，按规则空仓。",
   "history": [
     {
       "date": "2026-07-25",
@@ -565,6 +565,14 @@
       "sh": -0.81,
       "cy": -3.61,
       "nd": -3.35
+    },
+    {
+      "date": "2026-12-03",
+      "action": "空仓",
+      "signal": "EMPTY",
+      "sh": -0.7,
+      "cy": -4.42,
+      "nd": -2.47
     }
   ]
 }
