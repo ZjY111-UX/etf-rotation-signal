@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 10:35:00",
+  "generated_at": "2026-12-17 21:41:17",
   "trading_day": true,
   "lookback": 20,
   "threshold_pct": 0.1,
@@ -8,37 +8,31 @@
       "key": "sh",
       "name": "上证指数",
       "code": "000001",
-      "base_date": "2026-11-18",
-      "base_price": 3587.83,
-      "last_price": 3616.69,
-      "cum_pct": 0.8
+      "base_date": "2026-11-19",
+      "base_price": 3577.62,
+      "last_price": 3616.04,
+      "cum_pct": 1.07
     },
     {
       "key": "cy",
       "name": "创业板50指数",
       "code": "399673",
-      "base_date": "2026-11-18",
-      "base_price": 2288.97,
-      "last_price": 2277.2,
-      "cum_pct": -0.51
+      "base_date": "2026-11-19",
+      "base_price": 2273.04,
+      "last_price": 2336.21,
+      "cum_pct": 2.78
     },
     {
       "key": "nd",
       "name": "国泰纳指ETF",
       "code": "513100",
-      "base_date": "2026-11-18",
-      "base_price": 2.167,
-      "last_price": 2.073,
-      "cum_pct": -4.34
+      "base_date": "2026-11-19",
+      "base_price": 2.175,
+      "last_price": 2.108,
+      "cum_pct": -3.08
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-19",
-      "sh": -0.28,
-      "cy": -0.7,
-      "nd": 0.37
-    },
     {
       "date": "2026-11-20",
       "sh": -1.23,
@@ -149,14 +143,20 @@
     },
     {
       "date": "2026-12-16",
-      "sh": -0.3,
-      "cy": -0.37,
-      "nd": -0.81
+      "sh": -0.15,
+      "cy": 1.73,
+      "nd": -0.33
+    },
+    {
+      "date": "2026-12-17",
+      "sh": -0.17,
+      "cy": 0.48,
+      "nd": 1.2
     }
   ],
-  "signal": "EMPTY",
-  "action": "空仓",
-  "reason": "上证指数涨幅最大（+0.80%），不满足买入条件，按规则空仓。",
+  "signal": "BUY_CY",
+  "action": "买入创业板50",
+  "reason": "创业板50涨幅最大且为正（+2.78%），领先纳指ETF 5.86% ≥ 0.1%，买入创业板50。",
   "history": [
     {
       "date": "2026-07-25",
@@ -589,6 +589,14 @@
       "sh": 0.8,
       "cy": -0.51,
       "nd": -4.34
+    },
+    {
+      "date": "2026-12-17",
+      "action": "买入创业板50",
+      "signal": "BUY_CY",
+      "sh": 1.07,
+      "cy": 2.78,
+      "nd": -3.08
     }
   ]
 }
