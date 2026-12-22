@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 21:15:49",
+  "generated_at": "2026-12-22 22:31:03",
   "trading_day": true,
   "lookback": 20,
   "threshold_pct": 0.1,
@@ -8,43 +8,31 @@
       "key": "sh",
       "name": "上证指数",
       "code": "000001",
-      "base_date": "2026-11-20",
-      "base_price": 3533.79,
-      "last_price": 3619.74,
-      "cum_pct": 2.43
+      "base_date": "2026-11-24",
+      "base_price": 3548.37,
+      "last_price": 3603.06,
+      "cum_pct": 1.54
     },
     {
       "key": "cy",
       "name": "创业板50指数",
       "code": "399673",
-      "base_date": "2026-11-20",
-      "base_price": 2192.8,
-      "last_price": 2304.74,
-      "cum_pct": 5.1
+      "base_date": "2026-11-24",
+      "base_price": 2261.33,
+      "last_price": 2233.01,
+      "cum_pct": -1.25
     },
     {
       "key": "nd",
       "name": "国泰纳指ETF",
       "code": "513100",
-      "base_date": "2026-11-20",
-      "base_price": 2.074,
-      "last_price": 2.145,
-      "cum_pct": 3.42
+      "base_date": "2026-11-24",
+      "base_price": 2.131,
+      "last_price": 2.21,
+      "cum_pct": 3.71
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-23",
-      "sh": 0.15,
-      "cy": 3.2,
-      "nd": -1.16
-    },
-    {
-      "date": "2026-11-24",
-      "sh": 0.27,
-      "cy": -0.07,
-      "nd": 3.95
-    },
     {
       "date": "2026-11-25",
       "sh": -2.03,
@@ -152,11 +140,23 @@
       "sh": 0.1,
       "cy": -1.35,
       "nd": 1.76
+    },
+    {
+      "date": "2026-12-21",
+      "sh": 0.12,
+      "cy": 1.02,
+      "nd": 3.31
+    },
+    {
+      "date": "2026-12-22",
+      "sh": -0.58,
+      "cy": -4.09,
+      "nd": -0.27
     }
   ],
-  "signal": "BUY_CY",
-  "action": "买入创业板50",
-  "reason": "创业板50涨幅最大且为正（+5.10%），领先纳指ETF 1.68% ≥ 0.1%，买入创业板50。",
+  "signal": "BUY_ND",
+  "action": "买入纳指国泰ETF",
+  "reason": "纳指ETF涨幅最大且为正（+3.71%），领先创业板50 4.96% ≥ 0.1%，买入纳指国泰ETF。",
   "history": [
     {
       "date": "2026-07-25",
@@ -605,6 +605,14 @@
       "sh": 2.43,
       "cy": 5.1,
       "nd": 3.42
+    },
+    {
+      "date": "2026-12-22",
+      "action": "买入纳指国泰ETF",
+      "signal": "BUY_ND",
+      "sh": 1.54,
+      "cy": -1.25,
+      "nd": 3.71
     }
   ]
 }
