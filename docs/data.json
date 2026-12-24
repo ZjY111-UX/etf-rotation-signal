@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 22:14:09",
+  "generated_at": "2026-12-24 22:16:25",
   "trading_day": true,
   "lookback": 20,
   "threshold_pct": 0.1,
@@ -8,37 +8,31 @@
       "key": "sh",
       "name": "上证指数",
       "code": "000001",
-      "base_date": "2026-11-25",
-      "base_price": 3476.47,
-      "last_price": 3578.63,
-      "cum_pct": 2.94
+      "base_date": "2026-11-26",
+      "base_price": 3476.88,
+      "last_price": 3583.72,
+      "cum_pct": 3.07
     },
     {
       "key": "cy",
       "name": "创业板50指数",
       "code": "399673",
-      "base_date": "2026-11-25",
-      "base_price": 2169.88,
-      "last_price": 2172.79,
-      "cum_pct": 0.13
+      "base_date": "2026-11-26",
+      "base_price": 2183.39,
+      "last_price": 2178.45,
+      "cum_pct": -0.23
     },
     {
       "key": "nd",
       "name": "国泰纳指ETF",
       "code": "513100",
-      "base_date": "2026-11-25",
-      "base_price": 2.049,
-      "last_price": 2.21,
-      "cum_pct": 7.86
+      "base_date": "2026-11-26",
+      "base_price": 2.073,
+      "last_price": 2.239,
+      "cum_pct": 8.01
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-26",
-      "sh": 0.01,
-      "cy": 0.62,
-      "nd": 1.17
-    },
     {
       "date": "2026-11-27",
       "sh": 3.73,
@@ -152,11 +146,17 @@
       "sh": -0.68,
       "cy": -2.7,
       "nd": 0.0
+    },
+    {
+      "date": "2026-12-24",
+      "sh": 0.14,
+      "cy": 0.26,
+      "nd": 1.31
     }
   ],
   "signal": "BUY_ND",
   "action": "买入纳指国泰ETF",
-  "reason": "纳指ETF涨幅最大且为正（+7.86%），领先创业板50 7.72% ≥ 0.1%，买入纳指国泰ETF。",
+  "reason": "纳指ETF涨幅最大且为正（+8.01%），领先创业板50 8.23% ≥ 0.1%，买入纳指国泰ETF。",
   "history": [
     {
       "date": "2026-07-25",
@@ -621,6 +621,14 @@
       "sh": 2.94,
       "cy": 0.13,
       "nd": 7.86
+    },
+    {
+      "date": "2026-12-24",
+      "action": "买入纳指国泰ETF",
+      "signal": "BUY_ND",
+      "sh": 3.07,
+      "cy": -0.23,
+      "nd": 8.01
     }
   ]
 }
